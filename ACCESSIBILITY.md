@@ -1,0 +1,46 @@
+# Accessibility Statement
+
+## Commitment
+
+We are committed to ensuring that this template's documentation and
+user-facing components are accessible to people with disabilities.
+
+## Standards
+
+We aim to conform to the following accessibility standards:
+
+- **WCAG 2.1 Level AA** for web content
+- **Section 508** (US Federal standard)
+- **EN 301 549** (European standard)
+
+## Documentation Accessibility
+
+- All Markdown files use proper heading hierarchy (h1 → h2 → h3)
+- Code blocks include language identifiers for syntax highlighting
+- Links have descriptive text (not "click here")
+- Images include alt text where applicable
+- Tables have proper headers
+
+## Development Guidelines
+
+When customizing this template for a new microservice:
+
+1. **Semantic HTML**: Use proper HTML elements for their intended purpose
+2. **Keyboard Navigation**: Ensure all interactive elements are keyboard accessible
+3. **Color Contrast**: Maintain minimum 4.5:1 contrast ratio for text
+4. **Focus Indicators**: Never remove focus outlines without accessible alternatives
+5. **ARIA**: Use ARIA attributes only when native HTML cannot achieve the same result
+6. **Screen Readers**: Test with screen readers (NVDA, VoiceOver, JAWS)
+
+## Reporting Accessibility Issues
+
+If you encounter an accessibility barrier, please report it via:
+
+- **GitHub Issues**: Use the "Documentation" or "Bug Report" template
+- **Email**: Contact maintainers directly
+
+Please include:
+- Description of the barrier
+- Steps to reproduce
+- Assistive technology used (if applicable)
+- Suggested improvement
